@@ -201,7 +201,7 @@ The following screenshots are included in the `Output` folder.
 
 Watch the complete project demonstration:
 
-[▶️ Click Here to Watch Data Digger Project](Project%20Demonstration.mp4)
+[▶️ Click Here to Watch Data Digger Project](https://github.com/Aditi020802/SQL-Projects-/blob/main/Project-1%20Data%20Digger/Project%20Demonstration.mov)
 
 ## ⚙️ How to Run the Project
 
